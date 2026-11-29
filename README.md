@@ -25,6 +25,12 @@ adb install bins/disable-assc-safetycore.apk
 
 Open the app once to apply the setting on your own device. No source code is shipped; the application is a minimal, single-activity package.
 
+### Compatibility limitations
+
+- This tool **does not work on devices shipped with Android 17 preinstalled**.
+- It may only apply to the ADV component that was automatically installed on devices running an earlier Android version.
+- Manual uninstallation of the relevant component may be required.
+
 ### Repository layout
 
 ```
@@ -58,6 +64,12 @@ adb install bins/disable-assc-safetycore.apk
 
 在自己的设备上打开一次即可应用设置。本项目不附源码，应用为最小的单 Activity 包。
 
+### 适用性限制
+
+- 本工具在**预装 Android 17 的设备上不可用**。
+- 它可能只适用于较低版本设备上被自动安装的 ADV 程序。
+- 相关组件可能需要手动卸载。
+
 ### 仓库结构
 
 ```
@@ -90,6 +102,12 @@ adb install bins/disable-assc-safetycore.apk
 ```
 
 在自己的裝置上開啟一次即可套用設定。本計畫不附原始碼，應用程式為最小的單一 Activity 套件。
+
+### 適用性限制
+
+- 本工具在**預裝 Android 17 的裝置上不可用**。
+- 它可能只適用於較低版本裝置上被自動安裝的 ADV 程式。
+- 相關元件可能需要手動解除安裝。
 
 ### 倉庫結構
 
